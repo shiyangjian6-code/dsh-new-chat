@@ -13,7 +13,7 @@
     "verify": "node scripts/verify.mjs"
   },
   "devDependencies": {
-    "acorn": "^8.15.0",
+    "acorn": "^8.19.2",
     "yaml": "^2.8.1"
   },
   "repository": {
